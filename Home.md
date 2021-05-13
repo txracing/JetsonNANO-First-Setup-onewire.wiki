@@ -4,6 +4,10 @@
 Jetson NANOの初期セットアップ時にディスプレイとキーボード・マウスを用意しなくても通常の利用ができるまでの手順を明確にする。
 
 ## 作業手順
+### PC側の準備（Teratermのインストール）
+### Jetson NANOの開梱
+### PCとUSBMicroケーブルで接続
+### Jetson NANOとUSBシリアルで接続
 ### ライセンスの承諾
 ![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/1.png)
 ### 言語、国、ロケール、システム時間、ホスト名、ユーザ名、パスワードの設定
