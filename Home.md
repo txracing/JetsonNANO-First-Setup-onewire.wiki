@@ -1,7 +1,7 @@
 # Welcome to the Jetson-First-Setup-onewire wiki!
 
 ## 目的
-Jetson NANOの初期セットアップ時にディスプレイとキーボード・マウスを用意しなくても通常の利用ができるまでの手順を明確にする。
+Jetson NANOの初期セットアップ時にディスプレイとキーボード・マウスを用意しなくても通常の利用ができるまでの手順を明確にする。要はUSBMicroケーブル1本でセットアップする手順。
 
 ## 作業手順
 ### PC側の準備（Teratermのインストール）
