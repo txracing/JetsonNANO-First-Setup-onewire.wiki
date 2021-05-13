@@ -5,6 +5,9 @@ Jetson NANOの初期セットアップ時にディスプレイとキーボード
 
 ## 作業手順
 ### PC側の準備（Teratermのインストール）
+
+[窓の社のサイトから](https://forest.watch.impress.co.jp/library/software/utf8teraterm/)
+
 ### Jetson NANOの開梱
 ### PCとUSBMicroケーブルで接続
 ### Jetson NANOとUSBシリアルで接続
