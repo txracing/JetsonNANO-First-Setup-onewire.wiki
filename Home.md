@@ -42,7 +42,13 @@ Jetson NANOの初期セットアップ時にディスプレイとキーボード
 
 ![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/25.png)
 
-### Wifiの設定
+6. 初期セットアップ終了し再起動後にログインできるか確認
+
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/26.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/27.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/28.png)
+
+7. Wifiの設定
 
 
 
