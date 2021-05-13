@@ -55,6 +55,20 @@ Jetson NANOの初期セットアップ時にディスプレイとキーボード
 
 注意：動作するUSBドングルの中でもリンクアップしたりしなかったり動作不安定のものがあります。
 ここではDeveloper KITの拡張ボードのm.2スロットにインテル製のm.2 wifiカードを挿して動作確認しています。
+そのため単純にインターフェースのupとWifiへの接続のみ設定します。
+
+`iw dev wlan0 link` wifi接続の確認
+`ip link show wlan0` インターフェースのUP/DOWNの確認
+`sudo ip link set wlan0 up` インターフェースのUP
+`sudo nmcli device wifi connect 'SSID' password 'PASSWORD'` WIFI設定
+
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/30.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/29.png)
+
+
+
+
+
 
 
 
