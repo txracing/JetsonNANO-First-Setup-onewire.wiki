@@ -36,8 +36,12 @@ Jetson NANOの初期セットアップ時にディスプレイとキーボード
 ![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/21.png)
 ![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/22.png)
 ![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/23.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/24.png)
 
 5. パフォーマンスのモード設定
+
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/25.png)
+
 ### Wifiの設定
 
 
