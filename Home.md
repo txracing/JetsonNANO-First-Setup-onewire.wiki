@@ -15,6 +15,18 @@ Jetson NANOの初期セットアップ時にディスプレイとキーボード
 
 2. 言語、国、ロケール、システム時間、ホスト名、ユーザ名、パスワードの設定
 
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/3.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/4.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/5.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/6.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/7.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/8.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/9.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/10.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/11.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/12.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/13.png)
+
 3. ディスクサイズ拡張
 
 4. ネットワーク設定（いったん作業を終了させて別途設定する）
