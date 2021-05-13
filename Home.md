@@ -29,7 +29,11 @@ Jetson NANOの初期セットアップ時にディスプレイとキーボード
 
 3. ディスクサイズ拡張
 
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/14.png)
+
 4. ネットワーク設定（いったん作業を終了させて別途設定する）
+
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/15.png)
 
 5. パフォーマンスのモード設定
 ### Wifiの設定
