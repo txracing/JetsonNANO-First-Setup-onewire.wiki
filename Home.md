@@ -10,6 +10,10 @@ Jetson NANOの初期セットアップ時にディスプレイとキーボード
 
 ### Jetson NANOの開梱
 ### PCとUSBMicroケーブルで接続
+comポートの設定は以下の通り
+
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/31.png)
+
 ### Jetson NANOとUSBシリアルで接続
 1. ライセンスの承諾
 
