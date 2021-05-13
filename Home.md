@@ -58,8 +58,11 @@ Jetson NANOの初期セットアップ時にディスプレイとキーボード
 そのため単純にインターフェースのupとWifiへの接続のみ設定します。
 
 `iw dev wlan0 link` wifi接続の確認
+
 `ip link show wlan0` インターフェースのUP/DOWNの確認
+
 `sudo ip link set wlan0 up` インターフェースのUP
+
 `sudo nmcli device wifi connect 'SSID' password 'PASSWORD'` WIFI設定
 
 ![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/30.png)
