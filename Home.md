@@ -78,19 +78,22 @@ comポートの設定は以下の通り
 USB経由でのネットワーク接続でもVNCの動作が確認できました。
 つまりWifi側の設定が他のIPアドレスが割り当てられた機器に対しアクセスを許してなくてもVNCの接続ができます。
 
-
 `sudo apt update`
+
 `sudo apt install vino`
 
 以下はリモートでログインするユーザーアカウントでホームディレクトリで実行すること。
 `mkdir -p ~/.config/autostart`
+
 `cp /usr/share/applications/vino-server.desktop ~/.config/autostart`
 
 `gsettings set org.gnome.Vino prompt-enabled false`
+
 `gsettings set org.gnome.Vino require-encryption false`
 
 下記のthepasswordはリモートでログインするユーザーのパスワードに読み替えること。
 `gsettings set org.gnome.Vino authentication-methods "['vnc']"`
+
 `gsettings set org.gnome.Vino vnc-password $(echo -n 'thepassword'|base64)`
 
 `sudo reboot`
