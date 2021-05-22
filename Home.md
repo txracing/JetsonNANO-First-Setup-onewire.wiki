@@ -109,12 +109,12 @@ USB経由でのネットワーク接続でもVNCの動作が確認できまし�
 
 ```
 Section "Screen"
-   Identifier    "Default Screen"  
-   Monitor       "Configured Monitor"  
-   Device        "Tegra0"  
-   SubSection "Display"  
-       Depth    24  
-       Virtual 1280 800 # Modify the resolution by editing these values  
-   EndSubSection  
+   Identifier    "Default Screen"
+   Monitor       "Configured Monitor"
+   Device        "Tegra0"
+   SubSection "Display"
+       Depth    24
+       Virtual 1280 800 # Modify the resolution by editing these values
+   EndSubSection
 EndSection
 ```
