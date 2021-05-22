@@ -107,7 +107,7 @@ USB経由でのネットワーク接続でもVNCの動作が確認できまし�
 
 /etc/X11/xorg.confに以下を追記（Xwindowの解像度を1280×800にするため）
 
-```Section "Screen"  
+```Section "Screen"
    Identifier    "Default Screen"  
    Monitor       "Configured Monitor"  
    Device        "Tegra0"  
@@ -116,13 +116,3 @@ USB経由でのネットワーク接続でもVNCの動作が確認できまし�
        Virtual 1280 800 # Modify the resolution by editing these values  
    EndSubSection  
 EndSection```
-
-
-
-
-
-
-
-
-
-
