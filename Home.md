@@ -98,8 +98,8 @@ USB経由でのネットワーク接続でもVNCの動作が確認できまし�
 
 下記のthepasswordはリモートでログインするユーザーのパスワードに読み替えること。
 
-`gsettings set org.gnome.Vino authentication-methods "['vnc']"
-gsettings set org.gnome.Vino vnc-password $(echo -n 'thepassword'|base64)
+`gsettings set org.gnome.Vino authentication-methods "['vnc']"  
+gsettings set org.gnome.Vino vnc-password $(echo -n 'thepassword'|base64)  
 sudo reboot`
 
 
