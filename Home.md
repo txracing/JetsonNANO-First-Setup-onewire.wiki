@@ -98,9 +98,11 @@ USB経由でのネットワーク接続でもVNCの動作が確認できまし�
 
 下記のthepasswordはリモートでログインするユーザーのパスワードに読み替えること。
 
-`gsettings set org.gnome.Vino authentication-methods "['vnc']"  
-gsettings set org.gnome.Vino vnc-password $(echo -n 'thepassword'|base64)  
-sudo reboot`
+`
+gsettings set org.gnome.Vino authentication-methods "['vnc']"
+gsettings set org.gnome.Vino vnc-password $(echo -n 'thepassword'|base64)
+sudo reboot
+`
 
 
 /etc/X11/xorg.confに以下を追記（Xwindowの解像度を1280×800にするため）
