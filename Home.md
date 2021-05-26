@@ -76,7 +76,12 @@ comポートの設定は以下の通り
 
 インターネットに接続済みであることが前提です。  
 USB経由でのネットワーク接続でもVNCの動作が確認できました。  
-つまりWifi側の設定が他のIPアドレスが割り当てられた機器に対しアクセスを許してなくてもVNCの接続ができます。  
+つまりWifi側の設定が他のIPアドレスが割り当てられた機器に対しアクセスを許してなくてもVNCの接続ができます。 
+(注意)L4Tのドキュメントにこうあります。
+The VNC server is only available after you have logged in to Jetson locally. If
+you wish VNC to be available automatically, use the system settings application
+to enable automatic login.
+つまり一度はディスプレイとマウス・キーボードを接続しないとVNCは動作しません。 
 
 ```
 sudo apt update
