@@ -82,6 +82,11 @@ The VNC server is only available after you have logged in to Jetson locally. If
 you wish VNC to be available automatically, use the system settings application
 to enable automatic login.
 つまり一度はディスプレイとマウス・キーボードを接続しないとVNCは動作しません。 
+なお設定は下記の画像のように設定するとVNCが使えました。
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/30.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/30.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/30.png)
+![](https://github.com/txracing/Jetson-First-Setup-onewire/blob/main/img/30.png)
 
 ```
 sudo apt update
